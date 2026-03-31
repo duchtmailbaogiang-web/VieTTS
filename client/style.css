@@ -1,0 +1,81 @@
+/* Tinh chỉnh Style riêng ko thuộc Tailwind CSS */
+
+/* Glassmorphism Classes */
+.glass-panel {
+    background: rgba(30, 41, 59, 0.5);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+}
+
+.glass-card {
+    background: rgba(15, 23, 42, 0.75);
+    backdrop-filter: blur(24px);
+    -webkit-backdrop-filter: blur(24px);
+}
+
+/* Animations */
+.animate-pulse-slow {
+    animation: pulse 8s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@keyframes shine {
+    100% { left: 125%; }
+}
+.animate-shine {
+    animation: shine 1.5s ease-out infinite;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(5px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+.animate-fade-in {
+    animation: fadeIn 0.4s ease-out forwards;
+}
+
+/* Custom Scrollbar Siêu mượt */
+.custom-scroll::-webkit-scrollbar {
+    width: 8px;
+}
+.custom-scroll::-webkit-scrollbar-track {
+    background: transparent;
+}
+.custom-scroll::-webkit-scrollbar-Thumb {
+    background: rgba(99, 102, 241, 0.4);
+    border-radius: 12px;
+}
+.custom-scroll::-webkit-scrollbar-thumb:hover {
+    background: rgba(99, 102, 241, 0.8);
+}
+
+/* Customizing the Default Audio Player for Dark Mode (Webkit hack) */
+.custom-audio-trick::-webkit-media-controls-panel {
+    background-color: #1e293b !important;
+}
+.custom-audio-trick::-webkit-media-controls-current-time-display,
+.custom-audio-trick::-webkit-media-controls-time-remaining-display {
+    color: #f8fafc;
+    font-weight: 500;
+}
+.custom-audio-trick::-webkit-media-controls-play-button,
+.custom-audio-trick::-webkit-media-controls-mute-button {
+    background-color: rgba(99, 102, 241, 0.2);
+    border-radius: 50%;
+}
+
+/* Tab Active Styles */
+.tab-btn {
+    color: #94a3b8; /* text-gray-400 */
+}
+.tab-btn.active {
+    color: #ffffff;
+    background-color: rgba(99, 102, 241, 0.2);
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    border: 1px solid rgba(99, 102, 241, 0.3);
+}
+
+/* Base Form focus states fix */
+input:focus, textarea:focus, select:focus {
+    outline: none !important;
+    box-shadow: none;
+}
